@@ -1,1 +1,1 @@
-Print ("hello from ZAKI")
+print("hello from ZAKI")
