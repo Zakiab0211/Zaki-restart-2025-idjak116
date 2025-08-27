@@ -58,21 +58,21 @@ Kode latihan Python untuk kelas **IDJAK116**
 
 ## 🔗 ❌ Error yang Pernah Muncul & Solusi
 
-**remote origin already exists**
+1. **remote origin already exists**
     ```bash
-    → git remote remove origin
+    git remote remove origin
 
-**branch 'main' already exists**
+2. **branch 'main' already exists**
     ```bash
-    → git checkout main
+    git checkout main
 
-**Permission denied (publickey)**
+3. **Permission denied (publickey)**
     ```bash
-    → Generate SSH key baru, add ke GitHub.
+    Generate SSH key baru, add ke GitHub.
 
-**Push Protection: secrets detected**
-    ```bash
-    → Tambahkan .ssh/ ke .gitignore lalu hapus dari history:
+4.**Push Protection: secrets detected**
+    
+5. **Tambahkan .ssh/ ke .gitignore lalu hapus dari history:**
      ```bash
     git rm -r --cached .ssh
     pip install git-filter-repo
@@ -81,14 +81,13 @@ Kode latihan Python untuk kelas **IDJAK116**
     git push origin main --force
     
 ## Bila Telah selesai semua tinggal jalankan perintah dibawah ini
-
-✅  **Sekarang workfloew  terakhir jalankan perintah dibawah ini semua**
+6. **Sekarang workfloew  terakhir jalankan perintah dibawah ini semua**
     ```bash
     git add .
     git commit -m "Update"
     git push origin main
 
-✅  **Lalu push ke GitHub:  **
+ 7. **Lalu push ke GitHub:  **
     ```bash
     git add README.md
     git commit -m "Add README with setup steps and error fixes"
