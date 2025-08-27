@@ -1,10 +1,10 @@
 # Zaki-restart-2025-idjak116
- ___        ______     ____ _                 _  ___  
      ___        ______     ____ _                 _  ___  
     / \ \      / / ___|   / ___| | ___  _   _  __| |/ _ \ 
    / _ \ \ /\ / /\___ \  | |   | |/ _ \| | | |/ _` | (_) |
   / ___ \ V  V /  ___) | | |___| | (_) | |_| | (_| |\__, |
  /_/   \_\_/\_/  |____/   \____|_|\___/ \__,_|\__,_|  /_/ 
+
 
 yaml
 Copy code
@@ -58,19 +58,19 @@ Kode latihan Python untuk kelas **IDJAK116**
 
 ## 🔗 ❌ Error yang Pernah Muncul & Solusi
 
-remote origin already exists
+**remote origin already exists**
     ```bash
     → git remote remove origin
 
-branch 'main' already exists
+**branch 'main' already exists**
     ```bash
     → git checkout main
 
-Permission denied (publickey)
+**Permission denied (publickey)**
     ```bash
     → Generate SSH key baru, add ke GitHub.
 
-Push Protection: secrets detected
+**Push Protection: secrets detected**
     ```bash
     → Tambahkan .ssh/ ke .gitignore lalu hapus dari history:
      ```bash
@@ -82,13 +82,13 @@ Push Protection: secrets detected
     
 ## Bila Telah selesai semua tinggal jalankan perintah dibawah ini
 
-✅  Sekarang workfloew  terakhir jalankan perintah dibawah ini semua
-     ```bash
+✅  **Sekarang workfloew  terakhir jalankan perintah dibawah ini semua**
+    ```bash
     git add .
     git commit -m "Update"
     git push origin main
 
-✅  Lalu push ke GitHub:  
+✅  **Lalu push ke GitHub:  **
     ```bash
     git add README.md
     git commit -m "Add README with setup steps and error fixes"
